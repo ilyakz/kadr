@@ -1,5 +1,17 @@
 # Changes
 
+## 1.1.1
+
+**English**
+
+- Fixed: after the computer slept, was docked or a monitor was reconnected, recording a screen could fail with "The parameter is incorrect" until Kadr was restarted. Kadr now finds the screen again by itself, and its list of monitors follows display changes.
+- If the chosen monitor is really gone, Kadr says so instead of showing a system error.
+
+**Русский**
+
+- Исправлено: после сна, подключения к доку или переподключения монитора запись экрана могла не начинаться с ошибкой «The parameter is incorrect», пока Kadr не перезапустят. Теперь Kadr сам находит экран заново, а список мониторов обновляется при смене дисплеев.
+- Если выбранный монитор действительно отключён, Kadr так и пишет вместо системной ошибки.
+
 ## 1.1.0
 
 **English**
